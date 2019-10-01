@@ -23,7 +23,7 @@ Also outputs angle delta and distance from reference line for AB line and Contou
 Included is an application, and source folders, along with UDP, TCP/IP, and serial NMEA simulators.
 
 
-====== Step by Step Software & Hardware Setup ======
+## Step by Step Software & Hardware Setup 
 This Wiki is about to undergo some major updates please bear with some errors and oversights in the meantime.
 Follow these steps below.
 
@@ -34,7 +34,7 @@ Follow these steps below.
   - A [[steering_angle_sensor:start|Wheel Angle Sensor]]
   - A [[steering_motor:start|Steering Motor]] or [[hydraulic_steering:start|hydraulic valves]]
 
-=====Laptop/Tablet=====
+### =====Laptop/Tablet=====
 AgOpenGPS runs on the Windows operating system. 
 It uses the .NET framework (4.0 minimum).
 
