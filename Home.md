@@ -4,7 +4,7 @@ Welcome to the jrk wiki!
 
 **AgOpenGPS**
 
-*** Important ***
+***[Test](Test) ***
 
 This software is for discussion and learning of Precision Ag algorithms and techniques. It is not in any way to be used on any physical equipment and is meant for use by a simulator only.
 
