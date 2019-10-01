@@ -1,6 +1,6 @@
 Welcome to the jrk wiki!
 
-====== # AgOpenGPS Dokuwiki ======
+# AgOpenGPS Dokuwiki
 
 **AgOpenGPS**
 
