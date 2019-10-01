@@ -1,5 +1,5 @@
 Welcome to the jrk wiki!
-
+![](https://github.com/aortner/images/blob/master/rect4191-3-8.png)
 # AgOpenGPS Dokuwiki
 
 **AgOpenGPS**
