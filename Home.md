@@ -1,6 +1,6 @@
 Welcome to the jrk wiki!
 
-====== AgOpenGPS Dokuwiki ======
+====== # AgOpenGPS Dokuwiki ======
 
 **AgOpenGPS**
 
@@ -51,7 +51,7 @@ Download software from [[https://github.com/farmerbriantee/AgOpenGPS|https://git
 There are some repos:
 
 
-agopengps: is an old stable version
+## agopengps: is an old stable version
 
 
   * Click AgOpenGPS:
